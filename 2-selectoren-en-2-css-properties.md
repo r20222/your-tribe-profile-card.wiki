@@ -1,0 +1,6 @@
+Een selector selecteerd in het css document een html element waaraan het daarna door middel van properties eigenschappen kan geven.
+
+Ik heb article p:nth-of-type(3) gebruikt in mijn css. Dit betekent dat deze selectors het 3e type selecteerd van het p element in het article element.
+
+voor de selector body heb ik bijvoorbeeld de property font-family gebruikt om het lettertype weer te geven, en de property color om de kleur van de letters te definiëren.
+
