@@ -16,4 +16,4 @@ Door deze bovenstaande schetsen kwam ik op het idee dat ik nu heb om te gaan mak
 
 ![IMG_20220907_115212](https://user-images.githubusercontent.com/101579892/188851950-746e81b4-2366-4ca1-89b5-5cbf5c4d7469.jpg)
 
-Deze schets wil ik gaan uitvoeren, ik had bedacht dat elk rondje een lichaamsdeel kan zijn. en als je eroverheen hovert veranderd het plaatje en als je dan klikt wil ik dat je achterop kan lezen waarom ik dat plaatje gekozen heb. De visuele hiërarchie wordt toegepast door de grootte van de rondjes en door de kleuren die ik wil gaan aanpassen. De handen en voeten zijn minder belangrijk dan het hoofd en de buik.
+Deze schets wil ik gaan uitvoeren, ik had bedacht dat elk rondje een lichaamsdeel kan zijn. en als je eroverheen hovert veranderd het plaatje en als je dan klikt wil ik dat je achterop kan lezen waarom ik dat plaatje gekozen heb. De visuele hiërarchie wordt toegepast door de grootte van de rondjes en door de kleuren die ik wil gaan aanpassen. De handen en voeten zijn minder belangrijk dan het hoofd en de buik. Dit is voor nu mijn definitieve schets.
