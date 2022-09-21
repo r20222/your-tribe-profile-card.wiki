@@ -8,7 +8,7 @@ Ik heb voor deze opdracht veel schetsen gemaakt die ook onder de andere kopjes t
 
 * Bouwen
 
-Tijdens het bouwen heb ik geleerd.
+Tijdens het bouwen heb ik geleerd. 
 
 * Integreren
 
