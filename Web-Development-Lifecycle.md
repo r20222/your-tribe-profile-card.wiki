@@ -7,6 +7,7 @@ De opdracht is om een visitekaartje te maken met HTML en CSS en eventueel Javasc
 Ik heb voor deze opdracht veel schetsen gemaakt die ook onder de andere kopjes terug te vinden zijn.
 
 [Breakdown schetsen](https://github.com/r20222/your-tribe-profile-card/wiki/foto's-breakdown-schetsen)
+
 [Schetsen visuele hiërarchie](https://github.com/r20222/your-tribe-profile-card/wiki/schetsen-visuele-hi%C3%ABrachie)
 
 * Bouwen
