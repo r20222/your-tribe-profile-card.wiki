@@ -8,10 +8,12 @@ Ik heb voor deze opdracht veel schetsen gemaakt die ook onder de andere kopjes t
 
 * Bouwen
 
-Tijdens het bouwen heb ik geleerd. 
+Tijdens het bouwen heb ik geleerd over HTML en CSS. Ik heb een paar keer mijn ontwerp aangepast omdat ik erachter kwam dat sommige dingen nog te moeilijk waren om te bouwen, of omdat ik nog een beter idee had. 
 
 * Integreren
 
-
+Mijn visitekaartje is geïntegreerd en te bekijken op: https://roelie.student.fdnd.nl/versie2
 
 * Testen
+
+Mijn teamgenoten hebben mijn visitekaartje bekeken en verbeterpunten toegevoegd bij de issues die ik vervolgens heb gelezen en heb uitgevoerd.
