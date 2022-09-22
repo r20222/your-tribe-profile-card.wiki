@@ -16,6 +16,10 @@ Tijdens het bouwen heb ik geleerd over HTML en CSS. Ik heb een paar keer mijn on
 
 [Oude versie visitekaartje](https://github.com/r20222/your-tribe-profile-card/wiki/oude-versie-visitekaartje)
 
+Ook heb ik tijdens het bouwen dingen geleerd over HTML en CSS, in het kopje hieronder leg ik er iets over uit:
+
+[selectoren en properties](https://github.com/r20222/your-tribe-profile-card/wiki/2-selectoren-en-2-css-properties)
+
 * Integreren
 
 Mijn visitekaartje is geïntegreerd en te bekijken op: https://roelie.student.fdnd.nl/versie2
