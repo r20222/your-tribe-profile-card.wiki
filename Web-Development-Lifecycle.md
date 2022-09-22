@@ -12,7 +12,9 @@ Ik heb voor deze opdracht veel schetsen gemaakt die ook onder de andere kopjes t
 
 * Bouwen
 
-Tijdens het bouwen heb ik geleerd over HTML en CSS. Ik heb een paar keer mijn ontwerp aangepast omdat ik erachter kwam dat sommige dingen nog te moeilijk waren om te bouwen, of omdat ik nog een beter idee had. 
+Tijdens het bouwen heb ik geleerd over HTML en CSS. Ik heb een paar keer mijn ontwerp aangepast omdat ik erachter kwam dat sommige dingen nog te moeilijk waren om te bouwen, of omdat ik nog een beter idee had. In het kopje hieronder vind je een van de eerdere versies die ik had gemaakt waar ik nog niet tevreden mee was:
+
+[Oude versie visitekaartje](https://github.com/r20222/your-tribe-profile-card/wiki/oude-versie-visitekaartje)
 
 * Integreren
 
